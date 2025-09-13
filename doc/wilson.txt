@@ -1,0 +1,12 @@
+
+-------------------
+Host localhost-server
+    HostName localhost
+    User fedora
+    Port 2222
+    PreferredAuthentications password
+    PubkeyAuthentication no
+    PasswordAuthentication yes
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+================================================
