@@ -1,0 +1,5 @@
+/home/fedora/wilson/build/CMakeFiles/epoll_server.dir
+/home/fedora/wilson/build/CMakeFiles/test_client.dir
+/home/fedora/wilson/build/CMakeFiles/latency_test_client.dir
+/home/fedora/wilson/build/CMakeFiles/edit_cache.dir
+/home/fedora/wilson/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -O2 -Wl,--dependency-file=CMakeFiles/test_client.dir/link.d CMakeFiles/test_client.dir/test_client.cpp.o -o bin/test_client

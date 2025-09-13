@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -O2 -Wl,--dependency-file=CMakeFiles/epoll_server.dir/link.d CMakeFiles/epoll_server.dir/epoll_server.cpp.o -o bin/epoll_server

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -O2 -Wl,--dependency-file=CMakeFiles/latency_test_client.dir/link.d CMakeFiles/latency_test_client.dir/latency_test_client.cpp.o -o bin/latency_test_client
